@@ -1,0 +1,116 @@
+body {
+    font-family: courier;
+    text-align: center;
+    background-image: linear-gradient(
+        rgb(223, 146, 172),
+        rgb(109, 101, 107),
+        rgb(223, 146, 172),
+        rgb(109, 101, 107),
+        rgb(223, 146, 172),
+        rgb(109, 101, 107),
+        rgb(223, 146, 172),
+        rgb(109, 101, 107),
+        rgb(223, 146, 172),
+        rgb(109, 101, 107),
+        rgb(223, 146, 172),
+        rgb(109, 101, 107),
+        rgb(223, 146, 172),
+        rgb(109, 101, 107)
+    );
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns */
+    gap: 20px;
+    width: 90%;
+    margin: 40px auto;
+}
+
+h1 {
+    text-shadow: 3px 3px 4px rgb(109, 101, 107); 
+    color: rgb(223, 146, 172);
+    border-radius: 10px; 
+    box-shadow: 2px 2px 15px rgb(109, 101, 107); 
+    background-image: radial-gradient(rgb(223, 146, 172), rgb(109, 101, 107)); 
+    background-repeat: no-repeat;
+}
+
+h2 {
+    text-shadow: 3px 3px 4px rgb(223, 146, 172); 
+    color: rgb(223, 146, 172);
+    border-radius: 10px; 
+    box-shadow: 2px 2px 15px rgb(223, 146, 172); 
+    background-color: rgb(109, 101, 107); 
+    background-repeat: no-repeat;
+}
+
+.button {
+    background-color: rgb(109, 101, 107);
+    text-shadow: 3px 3px 4px rgb(223, 146, 172); 
+    color: rgb(223, 146, 172);
+    border-radius: 10px; 
+    background-repeat: no-repeat;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 20px;
+    width: 200px;
+    display: inline-block;
+    box-shadow: 2px 2px 15px rgb(223, 146, 172);
+    cursor: pointer;
+    border: none;
+    margin-top: 20px;
+}
+
+.button:hover {
+    background-color: rgb(223, 146, 172);
+    text-shadow: 2px 2px 15px rgb(109, 101, 107); 
+    box-shadow: 2px 2px 20px rgb(109, 101, 107);
+    color: rgb(109, 101, 107);
+}
+.container,
+.container2,
+.container3 {
+    padding: 10%;
+    background-image: radial-gradient(
+        rgb(223, 146, 172),
+        rgb(109, 101, 107),
+        rgb(223, 146, 172),
+        rgb(109, 101, 107),
+        rgb(223, 146, 172),
+        rgb(109, 101, 107),
+        rgb(223, 146, 172),
+        rgb(109, 101, 107),
+        rgb(223, 146, 172),
+        rgb(109, 101, 107)
+    );
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Form styling */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    color: rgb(223, 146, 172);
+    text-shadow: 3px 3px 4px rgb(109, 101, 107); 
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid rgb(226, 195, 205);
+    border-radius: 5px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
